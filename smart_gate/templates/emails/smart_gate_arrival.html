@@ -1,0 +1,6 @@
+{% extends "templates/emails/smart_gate_base.html" %}
+{% block content %}
+<h2 style="font-size: 20px; margin: 10px 0 8px;">{{ _("{0} is at reception").format(doc.visitor_name) }}</h2>
+<p>{{ _("Your visitor checked in at {0}.").format(frappe.utils.format_datetime(doc.checked_in_at, "HH:mm")) }}{{ (" " ~ _("Company: {0}.").format(doc.visitor_company)) if doc.visitor_company else "" }}</p>
+{% if doc.guests %}<p>{{ _("With {0} guest(s).").format(doc.guests|length) }}</p>{% else %}{{ "" }}{% endif %}
+{% endblock %}

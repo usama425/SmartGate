@@ -1,0 +1,6 @@
+{% extends "templates/emails/smart_gate_base.html" %}
+{% block content %}
+<h2 style="font-size: 20px; margin: 10px 0 8px;">{{ _("A parcel is waiting for you") }}</h2>
+<p>{{ _("Reception received a parcel for you from {0}.").format(doc.carrier or _("a courier")) }}{{ (" " ~ _("Tracking number {0}.").format(doc.tracking_number)) if doc.tracking_number else "" }}</p>
+{% if doc.storage_location %}<p>{{ _("It is kept at {0}.").format(doc.storage_location) }}</p>{% else %}{{ "" }}{% endif %}
+{% endblock %}
