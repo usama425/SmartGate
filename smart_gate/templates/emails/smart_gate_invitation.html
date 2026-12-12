@@ -1,0 +1,10 @@
+{% extends "templates/emails/smart_gate_base.html" %}
+{% block content %}
+<h2 style="font-size: 20px; margin: 10px 0 8px;">{{ _("You are expected, {0}").format(doc.visitor_name) }}</h2>
+<p>{{ _("{0} has invited you on {1}.").format(host, frappe.utils.format_datetime(doc.expected_arrival, "EEEE d MMMM yyyy 'at' HH:mm")) }}</p>
+{% if site %}<p>{{ site.site_name }}{{ ("<br>" ~ site.address) if site.address else "" }}</p>{% else %}{{ "" }}{% endif %}
+<p>{{ _("Open your pass below and show its QR code at reception. You can also fill in your details beforehand to save time.") }}</p>
+{% set url = link %}
+{% set button = _("Open my visitor pass") %}
+{% include "templates/emails/smart_gate_button.html" %}
+{% endblock %}

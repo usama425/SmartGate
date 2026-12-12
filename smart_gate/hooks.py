@@ -38,3 +38,5 @@ scheduler_events = {
 	# no-shows, parcel reminders, occupancy
 	"daily": ["smart_gate.tasks.daily"],
 }
+
+jinja = {"methods": ["smart_gate.utils.badges.qr_data_uri"]}
