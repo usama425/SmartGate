@@ -1,7 +1,7 @@
 frappe.provide("smart_gate");
 
 // where the desk lives: /desk from Frappe v16, /app before
-smart_gate.desk = "/desk";
+smart_gate.desk = "/app";
 
 smart_gate.COLORS = {
 	Expected: "blue",

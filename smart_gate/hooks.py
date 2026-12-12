@@ -11,7 +11,7 @@ add_to_apps_screen = [
 		"name": "smart_gate",
 		"logo": "/assets/smart_gate/images/smartgate-logo.svg",
 		"title": "SmartGate",
-		"route": "/desk/smartgate",
+		"route": "/app/smartgate",
 		"has_permission": "smart_gate.utils.roles.has_app_permission",
 	}
 ]
