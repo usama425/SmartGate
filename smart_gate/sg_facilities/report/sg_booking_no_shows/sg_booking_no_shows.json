@@ -11,11 +11,11 @@
  "modified": "2026-12-12 22:00:00.000000",
  "modified_by": "Administrator",
  "module": "SG Facilities",
- "name": "SG Booking No-Shows",
+ "name": "SG Booking No Shows",
  "owner": "Administrator",
  "prepared_report": 0,
  "ref_doctype": "SG Booking",
- "report_name": "SG Booking No-Shows",
+ "report_name": "SG Booking No Shows",
  "report_type": "Script Report",
  "roles": [
   {
