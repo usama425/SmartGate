@@ -1,0 +1,412 @@
+{
+ "charts": [
+  {
+   "chart_name": "SG Visits per Day",
+   "label": "Visits per Day"
+  },
+  {
+   "chart_name": "SG Visits by Purpose",
+   "label": "Visits by Purpose"
+  },
+  {
+   "chart_name": "SG Bookings per Day",
+   "label": "Bookings per Day"
+  },
+  {
+   "chart_name": "SG Bookings by Status",
+   "label": "Bookings by Status"
+  }
+ ],
+ "content": "[{\"id\": \"sgw0000000\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Today</b></span>\", \"col\": 12}}, {\"id\": \"sgw0000001\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SG Visitors on Site\", \"col\": 4}}, {\"id\": \"sgw0000002\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SG Expected Today\", \"col\": 4}}, {\"id\": \"sgw0000003\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SG Parcels Waiting\", \"col\": 4}}, {\"id\": \"sgw0000004\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SG Active Permits\", \"col\": 4}}, {\"id\": \"sgw0000005\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SG Bookings Today\", \"col\": 4}}, {\"id\": \"sgw0000006\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SG Bookings to Approve\", \"col\": 4}}, {\"id\": \"sgw0000007\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"sgw0000008\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Reception\", \"col\": 3}}, {\"id\": \"sgw0000009\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Room Board\", \"col\": 3}}, {\"id\": \"sgw0000010\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Visits\", \"col\": 3}}, {\"id\": \"sgw0000011\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Bookings\", \"col\": 3}}, {\"id\": \"sgw0000012\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Work Permits\", \"col\": 3}}, {\"id\": \"sgw0000013\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Parcels\", \"col\": 3}}, {\"id\": \"sgw0000014\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"sgw0000015\", \"type\": \"chart\", \"data\": {\"chart_name\": \"SG Visits per Day\", \"col\": 6}}, {\"id\": \"sgw0000016\", \"type\": \"chart\", \"data\": {\"chart_name\": \"SG Visits by Purpose\", \"col\": 6}}, {\"id\": \"sgw0000017\", \"type\": \"chart\", \"data\": {\"chart_name\": \"SG Bookings per Day\", \"col\": 6}}, {\"id\": \"sgw0000018\", \"type\": \"chart\", \"data\": {\"chart_name\": \"SG Bookings by Status\", \"col\": 6}}, {\"id\": \"sgw0000019\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"sgw0000020\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Reports and Masters</b></span>\", \"col\": 12}}, {\"id\": \"sgw0000021\", \"type\": \"card\", \"data\": {\"card_name\": \"Visitors\", \"col\": 4}}, {\"id\": \"sgw0000022\", \"type\": \"card\", \"data\": {\"card_name\": \"Access and Safety\", \"col\": 4}}, {\"id\": \"sgw0000023\", \"type\": \"card\", \"data\": {\"card_name\": \"Facilities\", \"col\": 4}}, {\"id\": \"sgw0000024\", \"type\": \"card\", \"data\": {\"card_name\": \"Setup\", \"col\": 4}}, {\"id\": \"sgw0000025\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}]",
+ "creation": "2026-12-12 22:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "organization",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "SmartGate",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Visitors",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reception",
+   "link_count": 0,
+   "link_to": "sg-reception",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Visit",
+   "link_count": 0,
+   "link_to": "SG Visit",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Visitor",
+   "link_count": 0,
+   "link_to": "SG Visitor",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Watchlist Entry",
+   "link_count": 0,
+   "link_to": "SG Watchlist Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Parcel",
+   "link_count": 0,
+   "link_to": "SG Parcel",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Access and Safety",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Access Log",
+   "link_count": 0,
+   "link_to": "SG Access Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Work Permit",
+   "link_count": 0,
+   "link_to": "SG Work Permit",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Induction",
+   "link_count": 0,
+   "link_to": "SG Induction",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Roll Call",
+   "link_count": 0,
+   "link_to": "SG Roll Call",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Facilities",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Room Board",
+   "link_count": 0,
+   "link_to": "sg-room-board",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Booking",
+   "link_count": 0,
+   "link_to": "SG Booking",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Resource",
+   "link_count": 0,
+   "link_to": "SG Resource",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Setup",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "SmartGate Settings",
+   "link_count": 0,
+   "link_to": "SmartGate Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Site",
+   "link_count": 0,
+   "link_to": "SG Site",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Gate",
+   "link_count": 0,
+   "link_to": "SG Gate",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Visit Purpose",
+   "link_count": 0,
+   "link_to": "SG Visit Purpose",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 7,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Visitor Log",
+   "link_count": 0,
+   "link_to": "SG Visitor Log",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Overstays",
+   "link_count": 0,
+   "link_to": "SG Overstays",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Parcel Turnaround",
+   "link_count": 0,
+   "link_to": "SG Parcel Turnaround",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Site Occupancy",
+   "link_count": 0,
+   "link_to": "SG Site Occupancy",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Permits Expiring",
+   "link_count": 0,
+   "link_to": "SG Permits Expiring",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Room Utilisation",
+   "link_count": 0,
+   "link_to": "SG Room Utilisation",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Booking No Shows",
+   "link_count": 0,
+   "link_to": "SG Booking No Shows",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-12 22:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SG Visitors",
+ "name": "SmartGate",
+ "number_cards": [
+  {
+   "label": "Visitors on Site",
+   "number_card_name": "SG Visitors on Site"
+  },
+  {
+   "label": "Expected Today",
+   "number_card_name": "SG Expected Today"
+  },
+  {
+   "label": "Parcels Waiting",
+   "number_card_name": "SG Parcels Waiting"
+  },
+  {
+   "label": "Active Permits",
+   "number_card_name": "SG Active Permits"
+  },
+  {
+   "label": "Bookings Today",
+   "number_card_name": "SG Bookings Today"
+  },
+  {
+   "label": "Bookings to Approve",
+   "number_card_name": "SG Bookings to Approve"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "SG Manager"
+  },
+  {
+   "role": "SG Receptionist"
+  },
+  {
+   "role": "SG Host"
+  },
+  {
+   "role": "SG Facilities"
+  }
+ ],
+ "sequence_id": 28.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "label": "Reception",
+   "link_to": "sg-reception",
+   "stats_filter": "",
+   "type": "Page"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "",
+   "label": "Room Board",
+   "link_to": "sg-room-board",
+   "stats_filter": "",
+   "type": "Page"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Visits",
+   "link_to": "SG Visit",
+   "stats_filter": "",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "Calendar",
+   "label": "Bookings",
+   "link_to": "SG Booking",
+   "stats_filter": "",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "Work Permits",
+   "link_to": "SG Work Permit",
+   "stats_filter": "",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Parcels",
+   "link_to": "SG Parcel",
+   "stats_filter": "",
+   "type": "DocType"
+  }
+ ],
+ "title": "SmartGate"
+}
