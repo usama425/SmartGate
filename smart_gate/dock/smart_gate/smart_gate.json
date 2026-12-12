@@ -1,0 +1,47 @@
+{
+ "app": "smart_gate",
+ "creation": "2026-12-12 22:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "modified": "2026-12-12 22:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "smart_gate",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": "",
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "link_type": "Sidebar",
+   "icon": "door-open",
+   "link_to": "SG Visitors",
+   "title": "Visitors"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "link_type": "Sidebar",
+   "icon": "shield-check",
+   "link_to": "SG Access",
+   "title": "Access"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "link_type": "Sidebar",
+   "icon": "calendar-days",
+   "link_to": "SG Facilities",
+   "title": "Facilities"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "link_type": "Sidebar",
+   "icon": "settings",
+   "link_to": "SG Setup",
+   "title": "Setup"
+  }
+ ]
+}
