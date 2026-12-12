@@ -1,0 +1,36 @@
+{
+ "content": null,
+ "creation": "2026-12-12 22:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "calendar",
+ "idx": 0,
+ "modified": "2026-12-12 22:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SG Facilities",
+ "name": "sg-room-board",
+ "owner": "Administrator",
+ "page_name": "sg-room-board",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "SG Manager"
+  },
+  {
+   "role": "SG Receptionist"
+  },
+  {
+   "role": "SG Host"
+  },
+  {
+   "role": "SG Facilities"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Room Board"
+}
