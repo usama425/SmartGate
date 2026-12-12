@@ -1,0 +1,71 @@
+{% extends "templates/web.html" %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block page_content %}
+<div class="sg-web">
+	{% if reason %}
+	<div class="sg-card"><h2>{{ _("Pass not available") }}</h2><p>{{ reason }}</p></div>
+	{% else %}
+	<div class="sg-card">
+		<h2>{{ _("Welcome, {0}").format(visit.visitor|e) }}</h2>
+		<p class="sg-meta">{{ _("Visiting {0} at {1}").format(visit.host|e, visit.site|e) }} · {{ frappe.utils.format_datetime(visit.arrival, "d MMM yyyy HH:mm") }}{{ (" – " ~ frappe.utils.format_datetime(visit.departure, "HH:mm")) if visit.departure else "" }}</p>
+		{% if visit.address %}<p class="sg-meta">{{ visit.address|e }}</p>{% else %}{{ "" }}{% endif %}
+		{% if qr %}
+		<div class="sg-pass">
+			{{ qr }}
+			<div class="sg-code">{{ visit.badge_code }}</div>
+			<p class="sg-meta">{{ _("Show this code at reception.") }}</p>
+		</div>
+		{% else %}<p>{{ _("Your visit is {0}.").format(_(visit.status)) }}</p>{% endif %}
+	</div>
+	{% if visit.open and not visit.agreed %}
+	<div class="sg-card">
+		<h4>{{ _("Save time at reception") }}</h4>
+		<div class="sg-note">{{ agreement|e }}</div>
+		<form class="sg-pre">
+			<label>{{ _("ID type") }}</label>
+			<select name="id_type"><option value="">{{ _("Choose") }}</option><option>National ID</option><option>Passport</option><option>Driving Licence</option><option>Company ID</option><option>Other</option></select>
+			<label>{{ _("ID number") }}</label>
+			<input type="text" name="id_number">
+			<label>{{ _("Phone") }}</label>
+			<input type="text" name="phone">
+			<label>{{ _("Car registration") }}</label>
+			<input type="text" name="vehicle_number">
+			<label>{{ _("Type your full name to accept") }} *</label>
+			<input type="text" name="agreement_name">
+			<p class="sg-error text-danger" style="display: none; margin-top: 10px;"></p>
+			<button class="btn btn-primary" type="submit" style="margin-top: 14px;">{{ _("Accept and save") }}</button>
+		</form>
+	</div>
+	<script>
+	frappe.ready(function () {
+		const form = document.querySelector(".sg-pre");
+		const error = form.querySelector(".sg-error");
+		form.addEventListener("submit", (e) => {
+			e.preventDefault();
+			const data = {};
+			new FormData(form).forEach((v, k) => (data[k] = v));
+			frappe.call({
+				method: "smart_gate.api.visit_pre_check_in",
+				type: "POST",
+				args: { token: {{ token | tojson }}, data },
+				btn: form.querySelector("button"),
+				callback: (r) => {
+					if (!r.message.ok) {
+						error.textContent = r.message.message;
+						error.style.display = "";
+						return;
+					}
+					window.location.reload();
+				},
+			});
+		});
+	});
+	</script>
+	{% elif visit.agreed %}
+	<div class="sg-card"><div class="sg-done">{{ _("You have accepted the visitor agreement. See you soon!") }}</div></div>
+	{% else %}{{ "" }}{% endif %}
+	{% endif %}
+</div>
+{% endblock %}

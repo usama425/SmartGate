@@ -26,3 +26,15 @@ after_install = "smart_gate.install.after_install"
 after_migrate = "smart_gate.install.after_migrate"
 before_uninstall = "smart_gate.install.before_uninstall"
 before_tests = "smart_gate.install.before_tests"
+
+# Visitors open their pass and fill in their details here, through a link with a token
+website_route_rules = [{"from_route": "/visit/<token>", "to_route": "visit"}]
+
+scheduler_events = {
+	"cron": {
+		# release unclaimed bookings, complete finished ones, overstay alerts
+		"*/15 * * * *": ["smart_gate.tasks.every_fifteen_minutes"],
+	},
+	# no-shows, parcel reminders, occupancy
+	"daily": ["smart_gate.tasks.daily"],
+}
