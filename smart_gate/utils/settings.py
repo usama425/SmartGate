@@ -86,6 +86,14 @@ def site_secret() -> str:
 	return get_encryption_key()
 
 
+def hash_token(token: str) -> str:
+	"""Links sent to visitors carry a random token; only this keyed hash of it is stored."""
+	import hashlib
+	import hmac
+
+	return hmac.new(site_secret().encode(), (token or "").encode(), hashlib.sha256).hexdigest()
+
+
 def keep_writes() -> None:
 	"""Frappe rolls back the database after GET requests; pages that record something must ask to keep it."""
 	frappe.local.flags.commit = True
