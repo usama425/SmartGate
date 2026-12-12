@@ -1,0 +1,210 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-12 22:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "general_tab",
+  "organisation_name",
+  "default_site",
+  "cb_1",
+  "pass_early_minutes",
+  "pass_grace_hours",
+  "visitors_section",
+  "email_invitations",
+  "notify_host",
+  "screen_watchlist",
+  "cb_2",
+  "capture_id",
+  "nda_text",
+  "overstay_minutes",
+  "bookings_tab",
+  "release_minutes",
+  "min_booking_minutes",
+  "cb_3",
+  "advance_days",
+  "permits_tab",
+  "induction_months",
+  "cb_4",
+  "parcel_reminder_days"
+ ],
+ "fields": [
+  {
+   "fieldname": "general_tab",
+   "fieldtype": "Tab Break",
+   "label": "General"
+  },
+  {
+   "fieldname": "organisation_name",
+   "fieldtype": "Data",
+   "label": "Organisation Name",
+   "default": "SmartGate",
+   "description": "Shown on passes, badges and emails."
+  },
+  {
+   "fieldname": "default_site",
+   "fieldtype": "Link",
+   "label": "Default Site",
+   "options": "SG Site"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pass_early_minutes",
+   "fieldtype": "Int",
+   "label": "Passes Work from (minutes before arrival)",
+   "default": "60"
+  },
+  {
+   "fieldname": "pass_grace_hours",
+   "fieldtype": "Int",
+   "label": "Passes Work until (hours after departure)",
+   "default": "4"
+  },
+  {
+   "fieldname": "visitors_section",
+   "fieldtype": "Section Break",
+   "label": "Visitors"
+  },
+  {
+   "fieldname": "email_invitations",
+   "fieldtype": "Check",
+   "label": "Email Visitors Their Pass",
+   "default": "1"
+  },
+  {
+   "fieldname": "notify_host",
+   "fieldtype": "Check",
+   "label": "Tell the Host When Their Visitor Arrives",
+   "default": "1"
+  },
+  {
+   "fieldname": "screen_watchlist",
+   "fieldtype": "Check",
+   "label": "Screen Visitors against the Watchlist",
+   "default": "1"
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "capture_id",
+   "fieldtype": "Check",
+   "label": "Record the ID Document at Check-in",
+   "default": "1"
+  },
+  {
+   "fieldname": "nda_text",
+   "fieldtype": "Small Text",
+   "label": "Visitor Agreement",
+   "default": "I will keep confidential anything I see or hear during my visit and follow the site safety rules."
+  },
+  {
+   "fieldname": "overstay_minutes",
+   "fieldtype": "Int",
+   "label": "Flag Overstays after (minutes)",
+   "default": "30"
+  },
+  {
+   "fieldname": "bookings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Bookings"
+  },
+  {
+   "fieldname": "release_minutes",
+   "fieldtype": "Int",
+   "label": "Release Unclaimed Bookings after (minutes)",
+   "default": "15",
+   "description": "0 never releases."
+  },
+  {
+   "fieldname": "min_booking_minutes",
+   "fieldtype": "Int",
+   "label": "Min Booking Minutes",
+   "default": "15"
+  },
+  {
+   "fieldname": "cb_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "advance_days",
+   "fieldtype": "Int",
+   "label": "Book up to (days ahead)",
+   "default": "60"
+  },
+  {
+   "fieldname": "permits_tab",
+   "fieldtype": "Tab Break",
+   "label": "Contractors"
+  },
+  {
+   "fieldname": "induction_months",
+   "fieldtype": "Int",
+   "label": "Inductions Are Valid for (months)",
+   "default": "12"
+  },
+  {
+   "fieldname": "cb_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "parcel_reminder_days",
+   "fieldtype": "Int",
+   "label": "Remind about Uncollected Parcels after (days)",
+   "default": "2"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-12 22:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SG Setup",
+ "name": "SmartGate Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "role": "SG Manager",
+   "read": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "role": "SG Receptionist",
+   "read": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "SG Host",
+   "read": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "SG Facilities",
+   "read": 1,
+   "print": 1,
+   "email": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
