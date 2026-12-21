@@ -53,8 +53,8 @@ def free_slots(
 	close = datetime.combine(day, open_to)
 	pad = timedelta(minutes=buffer_minutes or 0)
 	out = []
-	for s, e in sorted(busy):
-		s, e = max(s - pad, cursor), e + pad
+	for busy_start, busy_end in sorted(busy):
+		s, e = max(busy_start - pad, cursor), busy_end + pad
 		if s > cursor and (s - cursor).total_seconds() / 60 >= min_minutes:
 			out.append((cursor, min(s, close)))
 		cursor = max(cursor, e)
